@@ -21,11 +21,11 @@ public final class NumberUtil {
     private static final BigDecimal TRILLION = new BigDecimal(1_000_000_000_000L);
     private static final BigDecimal QUADRILLION = new BigDecimal(1_000_000_000_000_000L);
     private static final BigDecimal QUINTILLION = new BigDecimal(1_000_000_000_000_000_000L);
-    private static final BigDecimal SEXTILLION = new BigDecimal(1_000_000_000_000_000_000_000L);
-    private static final BigDecimal SEPTILLION = new BigDecimal(1_000_000_000_000_000_000_000_000L);
-    private static final BigDecimal OCTILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000L);
-    private static final BigDecimal NONILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000_000L);
-    private static final BigDecimal DECILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000_000_000L);
+    private static final BigDecimal SEXTILLION = new BigDecimal("1000000000000000000000");
+    private static final BigDecimal SEPTILLION = new BigDecimal("1000000000000000000000000");
+    private static final BigDecimal OCTILLION = new BigDecimal("1000000000000000000000000000");
+    private static final BigDecimal NONILLION = new BigDecimal("1000000000000000000000000000000");
+    private static final BigDecimal DECILLION = new BigDecimal("1000000000000000000000000000000000");
 
     private static final DecimalFormat twoDPlaces = new DecimalFormat("#,###.##");
     private static final DecimalFormat currencyFormat = new DecimalFormat("#0.00", DecimalFormatSymbols.getInstance(Locale.US));
