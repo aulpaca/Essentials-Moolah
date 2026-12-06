@@ -19,6 +19,13 @@ public final class NumberUtil {
     private static final BigDecimal MILLION = new BigDecimal(1_000_000);
     private static final BigDecimal BILLION = new BigDecimal(1_000_000_000);
     private static final BigDecimal TRILLION = new BigDecimal(1_000_000_000_000L);
+    private static final BigDecimal QUADRILLION = new BigDecimal(1_000_000_000_000_000L);
+    private static final BigDecimal QUINTILLION = new BigDecimal(1_000_000_000_000_000_000L);
+    private static final BigDecimal SEXTILLION = new BigDecimal(1_000_000_000_000_000_000_000L);
+    private static final BigDecimal SEPTILLION = new BigDecimal(1_000_000_000_000_000_000_000_000L);
+    private static final BigDecimal OCTILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000L);
+    private static final BigDecimal NONILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000_000L);
+    private static final BigDecimal DECILLION = new BigDecimal(1_000_000_000_000_000_000_000_000_000_000_000L);
 
     private static final DecimalFormat twoDPlaces = new DecimalFormat("#,###.##");
     private static final DecimalFormat currencyFormat = new DecimalFormat("#0.00", DecimalFormatSymbols.getInstance(Locale.US));
@@ -173,6 +180,34 @@ public final class NumberUtil {
             }
             case "T": {
                 multiplier = TRILLION;
+                break;
+            }
+            case "QA": {
+                multiplier = QUADRILLION;
+                break;
+            }
+            case "QT": {
+                multiplier = QUINTILLION;
+                break;
+            }
+            case "SX": {
+                multiplier = SEXTILLION;
+                break;
+            }
+            case "SP": {
+                multiplier = SEPTILLION;
+                break;
+            }
+            case "OC": {
+                multiplier = OCTILLION;
+                break;
+            }
+            case "NO": {
+                multiplier = NONILLION;
+                break;
+            }
+            case "DC": {
+                multiplier = DECILLION;
                 break;
             }
             default:
